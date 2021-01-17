@@ -16,7 +16,7 @@ The bot has multiple functionalities:
 
 # 2. Ciocoflenderposting
 
-It has a %5 chance to post an image right after anyone sends a message in any chat channel
+It has a 5% chance to post an image right after anyone sends a message in any chat channel
 
 # 3. Emoji Counter
 
