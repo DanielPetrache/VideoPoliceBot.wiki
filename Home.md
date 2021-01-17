@@ -16,8 +16,8 @@ The bot has multiple functionalities:
 
 # 2. Ciocoflenderposting
 
-It has a 5% chance to post an image right after anyone sends a message in any chat channel
+-It has a 5% chance to post an image right after anyone sends a message in any chat channel
 
 # 3. Emoji Counter
 
-It keeps track of how many times each emoji has been used by each member of the server using a SQLite database. Any user can see a top of up to 15 most used emojis for any user of the server.
+-It keeps track of how many times each emoji has been used by each member of the server using a SQLite database. Any user can see a top of up to 15 most used emojis for any user of the server.
